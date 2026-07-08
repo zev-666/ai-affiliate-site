@@ -1,0 +1,23 @@
+/* 自訂色彩：深藍夜色 + 訊號青綠，呼應「自動化 / 系統儀表板」的主題 */
+:root {
+  --ifm-color-primary: #0e7c86;
+  --ifm-color-primary-dark: #0c6f78;
+  --ifm-color-primary-darker: #0b6871;
+  --ifm-color-primary-darkest: #09565d;
+  --ifm-color-primary-light: #108994;
+  --ifm-color-primary-lighter: #11909b;
+  --ifm-color-primary-lightest: #14a4b0;
+  --ifm-code-font-size: 95%;
+  --ifm-heading-font-weight: 700;
+}
+
+[data-theme='dark'] {
+  --ifm-color-primary: #2dd4c7;
+  --ifm-color-primary-dark: #1fc2b5;
+  --ifm-color-primary-darker: #1db6a9;
+  --ifm-color-primary-darkest: #18958a;
+  --ifm-color-primary-light: #47dad0;
+  --ifm-color-primary-lighter: #55ded4;
+  --ifm-color-primary-lightest: #7de6de;
+  --ifm-background-color: #0b1220;
+}
